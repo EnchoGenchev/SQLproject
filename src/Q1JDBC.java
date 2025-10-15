@@ -1,7 +1,7 @@
 import java.sql.*;
 import java.util.Scanner;
 
-public class sample {
+public class Q1JDBC {
     //SQL Server connection information
     final static String HOSTNAME = "genc0000-sql-server.database.windows.net";
     final static String DBNAME = "cs-dsa-4513-sql-db";
@@ -56,7 +56,7 @@ public class sample {
             }
 
             else if (option.equals("2")) {
-                System.out.println("Enter pilot ID (integer):");
+                System.out.println("Enter pilot ID:");
                 int plid = sc.nextInt();
                 sc.nextLine();
                 System.out.println("Enter pilot name:");
